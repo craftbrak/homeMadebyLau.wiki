@@ -40,13 +40,17 @@ En tant qu'administrateur, je souhaite pouvoir afficher mes réseaux sociaux et 
 ### moteur de recherche B
 En tant que utilisateur non-enregistré, je souhaite pouvoir rechercher une recette sur base de son ingrédient, son titre, sa saison ou son type de moule afin de pouvoir facilement trouver ou retrouver une recette.
 
-
+### critères saison pour les recettes A
 En tant qu'administrateur, je souhaite pouvoir préciser la saison d'une recette afin que les utilisateurs puissent trouver des recettes de saison.
 
+### produit d'une recette sont répertorier A
 En tant qu'administrateur, je souhaite pouvoir préciser les produits utilisés dans une recette afin que les utilisateurs puissent les retrouver.
 
+### limite inscription atelier A
 En tant qu'administrateur, je souhaite pouvoir limiter le nombre d'inscriptions à un atelier afin d'éviter la surcharge lors d'un atelier.
 
+### confirmation inscription atelier A
 En tant qu'utilisateur enregistré, je souhaite pouvoir recevoir une confirmation automatique de mon inscription à un atelier afin de pouvoir m'en assurer.
 
+### confirmation inscription S
 En tant qu'utilisateur s'inscrivant, je souhaite pouvoir recevoir un mail de confirmation afin de m'assurer que le compte est lié à la bonne adresse email.
