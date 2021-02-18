@@ -60,3 +60,6 @@ En tant qu'administrateur, je souhaite avoir une adresse email professionnelle s
 
 ### intégration jitsi meet F
 En tant qu'administrateur, je souhaite que le site intègre jitsi meet afin de pouvoir proposer des ateliers virtuels de manière simplifiée.
+
+### formulaire de contact B
+En tant qu'administrateur, je souhaite que le site possède un formulaire de contact afin que les utilisateurs puissent facilement me contacter.
