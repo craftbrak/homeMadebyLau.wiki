@@ -43,7 +43,7 @@ En tant que utilisateur non-enregistré, je souhaite pouvoir rechercher une rece
 ### critères saison pour les recettes A
 En tant qu'administrateur, je souhaite pouvoir préciser la saison d'une recette afin que les utilisateurs puissent trouver des recettes de saison.
 
-### produit d'une recette sont répertorier A
+### produits utilisés répertoriés A
 En tant qu'administrateur, je souhaite pouvoir préciser les produits utilisés dans une recette afin que les utilisateurs puissent les retrouver.
 
 ### limite inscription atelier A
