@@ -54,3 +54,9 @@ En tant qu'utilisateur enregistré, je souhaite pouvoir recevoir une confirmatio
 
 ### confirmation inscription S
 En tant qu'utilisateur s'inscrivant, je souhaite pouvoir recevoir un mail de confirmation afin de m'assurer que le compte est lié à la bonne adresse email.
+
+### email pro F
+En tant qu'administrateur, je souhaite avoir une adresse email professionnelle sur le domaine de mon site à ma disposition afin que les utilisateurs puissent me contacter.
+
+### intégration jitsi meet F
+En tant qu'administrateur, je souhaite que le site intègre jitsi meet afin de pouvoir proposer des ateliers virtuels de manière simplifiée.
