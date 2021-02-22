@@ -4,6 +4,6 @@ Le site internet "Homemade by Lau" est un site de cuisine destiné à Laurence C
 
 # Description du client
 <test>
-<summary> test </summary>
+<summary>test</summary>
 
 Laurence Costermans est professeure d'anglais et conseillère Guy Demarle. Par le biais de ce site internet, elle cherche à promouvoir les produits Guy Demarle via son lien personnel, afin d'être rénumérée s'ils achètent un produit Guy Demarle par la suite.
