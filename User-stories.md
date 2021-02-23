@@ -1,7 +1,7 @@
 <h3>0 - Page d'accueil :</h3>
     En tant qu'administrateur, je souhaite avoir une page d'accueil de mon site afin de pouvoir me présenter.
 <details>
-    <h4>Description</h4>
+    <h4>**_Description_**</h4>
         Lorse de la connexion au site web, l'utilisateur arrive sur la page d'accueil permettant de me présenter.
     <h4>Tâches techniques</h4>
         <ul>
