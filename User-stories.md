@@ -12,12 +12,20 @@
 
 ***
 
-<h3>Publication recettes 1:</h3>
-En tant qu'administrateur, je souhaite pouvoir publier des recettes sur mon site afin de les promouvoir parmi mon audience.
+<h3>1 - Publication recettes :</h3>
+    En tant qu'administrateur, je souhaite pouvoir publier des recettes sur mon site afin de les promouvoir parmi mon audience.
 <details>
     <h4>Description</h4>
+        Mon site web doit me permettre de publier des recettes, qui possedent: un titre, une illlustration et sont disponibles en plusieurs langues, dans le but de le promouvoir auprès des personnes aui me suivent
     <h4>Tâches techniques</h4>
         <ul>
+            <li>Maquette de la page + css</li>
+            <li>Page à formulaire pour ajouter la recette</li>
+            <li>Champ "Recette"</li>
+            <li>Champ "Titre"</li>
+            <li>Champ "Illustration de la recette"</li>
+            <li>Créer une table "recette" dans la DB</li>
+            <li>Langue de la recette</li>
         </ul>
 </details>
 
