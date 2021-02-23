@@ -9,6 +9,7 @@
             <li>L'entièreté du texte de la page doit être stocké sous forme de strings dans un document .XML (afin de faciliter par la suite le multilinguisme)</li>
         </ul>
 </details>
+
 ***
 
 <h3>Publication recettes 1:</h3>
