@@ -1,6 +1,14 @@
-<h3> Page d'accueil 0:</h3>
-En tant qu'administrateur, je souhaite avoir une page d'accueil de mon site afin de pouvoir me présenter.
-
+<h3>0 - Page d'accueil :</h3>
+    En tant qu'administrateur, je souhaite avoir une page d'accueil de mon site afin de pouvoir me présenter.
+<details>
+    <h4>Description</h4>
+        Lorse de la connexion au site web, l'utilisateur arrive sur la page d'accueil permettant de naviguer sur mon site.
+    <h4>Tâches techniques</h4>
+        <ul>
+            <li>Maquette de la page + CSS</li>
+            <li>L'entièreté du texte de la page doit être stocké sous forme de strings dans un document .XML (afin de faciliter par la suite le multilinguisme)</li>
+        </ul>
+</details>
 ***
 
 <h3> Publication recettes 1:</h3>
