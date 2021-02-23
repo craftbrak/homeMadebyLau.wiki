@@ -1,5 +1,4 @@
-### page d'accueil 0:
-En tant qu'administrateur, je souhaite avoir une page d'accueil de mon site afin de pouvoir me présenter.
+<h1> page d'accueil 0:</h1>
 
 ### publication recettes 1:
 En tant qu'administrateur, je souhaite pouvoir publier des recettes sur mon site afin de les promouvoir parmi mon audience.
