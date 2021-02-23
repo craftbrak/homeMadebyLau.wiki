@@ -20,6 +20,7 @@ En tant qu'administrateur, je souhaite pouvoir publier des recettes sur mon site
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Affichage recettes 2:</h3>
@@ -30,6 +31,7 @@ En tant que visiteur non-enregistré, je souhaite pouvoir visualiser les recette
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Produits utilisés répertoriés 3:</h3>
@@ -40,6 +42,7 @@ En tant qu'administrateur, je souhaite pouvoir préciser les produits utilisés 
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Ajout modification produits 4:</h3>
@@ -50,6 +53,7 @@ En tant qu'administrateur, je souhaite pouvoir ajouter ou modifier un produit af
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Origine produits 5:</h3>
@@ -60,6 +64,7 @@ En tant qu'utilisateur non-enregistré, je souhaite pouvoir connaître la proven
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Affichage liens 6:</h3>
@@ -70,6 +75,7 @@ En tant qu'administrateur, je souhaite pouvoir afficher mes réseaux sociaux et 
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Critères saison pour les recettes 7:</h3>
@@ -80,6 +86,7 @@ En tant qu'administrateur, je souhaite pouvoir préciser la saison d'une recette
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Création atelier 8:</h3>
@@ -90,6 +97,7 @@ En tant qu'administrateur, je souhaite pouvoir proposer des ateliers de cuisine 
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Inscription site 9:</h3>
@@ -100,6 +108,7 @@ En tant qu'utilisateur non-inscrit, je souhaite pouvoir m'inscrire sur le site a
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Confirmation inscription 10:</h3>
@@ -110,6 +119,7 @@ En tant qu'utilisateur s'inscrivant, je souhaite pouvoir recevoir un mail de con
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Inscription atelier 11:</h3>
@@ -120,6 +130,7 @@ En tant qu'utilisateur enregistré, je souhaite pouvoir m'inscrire à un atelier
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Formulaire de contact 12:</h3>
@@ -130,6 +141,7 @@ En tant qu'administrateur, je souhaite que le site possède un formulaire de con
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Limite inscription atelier 13:</h3>
@@ -140,6 +152,7 @@ En tant qu'administrateur, je souhaite pouvoir limiter le nombre d'inscriptions 
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Confirmation inscription atelier 14:</h3>
@@ -150,6 +163,7 @@ En tant qu'utilisateur enregistré, je souhaite pouvoir recevoir une confirmatio
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Commentaire recettes 15:</h3>
@@ -160,6 +174,7 @@ En tant que visiteur enregistré, je souhaite pouvoir mettre des commentaires en
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Modération commentaire 16:</h3>
@@ -170,6 +185,7 @@ En tant qu'administrateur, je souhaite pouvoir supprimer un commentaire au-desso
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Réponse commentaire 17:</h3>
@@ -180,6 +196,7 @@ En tant qu'utilisateur enregistré, je souhaite pouvoir répondre aux commentair
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Site anglais 18:</h3>
@@ -190,6 +207,7 @@ En tant qu'utilisateur non-francophone non-enregistré, je souhaite pouvoir en c
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Moteur de recherche 19:</h3>
@@ -200,6 +218,7 @@ En tant que utilisateur non-enregistré, je souhaite pouvoir rechercher une rece
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Publication recettes anglais 20:</h3>
@@ -210,6 +229,7 @@ En tant qu'administrateur, je souhaite pouvoir poster les recettes en version tr
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Intégration jitsi meet 21:</h3>
@@ -220,6 +240,7 @@ En tant qu'administrateur, je souhaite que le site intègre jitsi meet afin de p
         <ul>
         </ul>
 </details>
+
 ***
 
 <h3>Email pro 22:</h3>
@@ -230,6 +251,7 @@ En tant qu'administrateur, je souhaite avoir une adresse email professionnelle s
         <ul>
         </ul>
 </details>
+
 ***
 
 
