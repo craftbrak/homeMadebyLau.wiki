@@ -38,7 +38,7 @@
         En tant qu'utilisateur, je souhaite pouvoir voir les recettes proposées sur le site web.
     <h4>Tâches techniques</h4>
         <ul>
-            <li>Requète API (get recette)</li>
+            <li>Requête API (get recette)</li>
             <li>Maquette de la page + css</li>
             <li>Page de recette</li>
         </ul>
